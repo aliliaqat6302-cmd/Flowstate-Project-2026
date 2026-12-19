@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
+    
     "paths": {
       "@/*": [
         "./src/*"
@@ -17,8 +17,7 @@
     "target": "esnext",
     "checkJs": true,
     "skipLibCheck": true,
-    "allowSyntheticDefaultImports": true,
-    "esModuleInterop": true,
+    
     "resolveJsonModule": true,
     "types": [
       "vite/client"
